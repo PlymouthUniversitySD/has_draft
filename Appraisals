@@ -1,11 +1,27 @@
-appraise "4.0" do
-  gem "rails", "~> 4.0.0"
+appraise "6.0" do
+  gem "rails", "~> 6.0.0"
 end
 
-appraise "4.1" do
-  gem "rails", "~> 4.1.12"
+appraise "6.1" do
+  gem "rails", "~> 6.1.0"
 end
 
-appraise "4.2" do
-  gem "rails", "~> 4.2.3"
+appraise "7.0" do
+  gem "rails", "~> 7.0.0"
+end
+
+appraise "7.1" do
+  gem "rails", "~> 7.1.0"
+end
+
+appraise "7.2" do
+  gem "rails", "~> 7.2.0"
+end
+
+appraise "8.0" do
+  gem "rails", "~> 8.0.0"
+end
+
+appraise "8.1" do
+  gem "rails", "~> 8.1.0"
 end
