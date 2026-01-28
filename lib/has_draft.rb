@@ -85,7 +85,7 @@ module HasDraft
     def copy_attributes_to_draft
       self.class.draft_columns.each do |attribute|
         # NOTE: skipping ActiveStorage::Attached::One for now
-        next if self.send(attribute).instance_of?(ActiveStorage::Attached::One)
+        next if defined?(ActiveStorage) && self.send(attribute).instance_of?(ActiveStorage::Attached::One)
 
         self.draft.send("#{attribute}=", send(attribute))
       end
@@ -95,7 +95,7 @@ module HasDraft
     def copy_attributes_from_draft
       self.class.draft_columns.each do |attribute|
         # NOTE: skipping ActiveStorage::Attached::One for now
-        next if self.send(attribute).instance_of?(ActiveStorage::Attached::One)
+        next if defined?(ActiveStorage) && self.send(attribute).instance_of?(ActiveStorage::Attached::One)
 
         self.send("#{attribute}=", self.draft.send(attribute))
       end
